@@ -59,6 +59,34 @@ Completed items moved here by the night agent (newest date first).
 
 Newest report at the top. The agent adds one block per run.
 
+## Nightly report — 2026-12-13
+
+**Branch(es) / PR(s):** `cursor/nightly-agent-queue-2026-12-13-fc38` → main
+
+### Summary
+
+No tasks in queue. The **Draft** section had no dated `## Draft — YYYY-MM-DD` block or bullets (cleared after 2026-07-04). No implementation work this run.
+
+### Completed
+
+- Nightly report appended to `docs/AGENT_QUEUE.md`.
+
+### Issues / blockers
+
+- None.
+
+### Deferred
+
+- None.
+
+### Ideas for later
+
+- Add new bullets under `## Draft — YYYY-MM-DD` when you have tasks for the night agent.
+
+### Manual tasks for you
+
+- None from tonight’s run. Ongoing operator items remain in [`docs/MANUAL_TASKS.md`](./MANUAL_TASKS.md) and [`docs/YOUR_TODO.md`](./YOUR_TODO.md) (e.g. ÖJAB seeds, merge open PRs).
+
 ## Nightly report — 2026-07-04
 
 **Branch(es) / PR(s):** `cursor/dormra-nightly-agent-queue-222d` → main
