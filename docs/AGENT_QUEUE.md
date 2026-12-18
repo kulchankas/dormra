@@ -59,6 +59,34 @@ Completed items moved here by the night agent (newest date first).
 
 Newest report at the top. The agent adds one block per run.
 
+## Nightly report — 2026-12-18
+
+**Branch(es) / PR(s):** `cursor/nightly-agent-queue-2026-12-18-fc38` → main
+
+### Summary
+
+No tasks in queue. The **Draft** section had no dated section and no bullets (last draft cleared 2026-07-04).
+
+### Completed
+
+- None (no implementation work).
+
+### Issues / blockers
+
+- None.
+
+### Deferred
+
+- None.
+
+### Ideas for later
+
+- (None from this run.)
+
+### Manual tasks for you
+
+- [ ] Add new bullets under `## Draft — YYYY-MM-DD` when you have tasks for the next night run.
+
 ## Nightly report — 2026-07-04
 
 **Branch(es) / PR(s):** `cursor/dormra-nightly-agent-queue-222d` → main
