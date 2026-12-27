@@ -85,7 +85,7 @@ No tasks in queue. The **Draft** section had no dated `## Draft — YYYY-MM-DD` 
 
 ### Manual tasks for you
 
-- None from tonight’s run. Ongoing operator items remain in [`docs/MANUAL_TASKS.md`](./MANUAL_TASKS.md) and [`docs/YOUR_TODO.md`](./docs/YOUR_TODO.md).
+- None from tonight’s run. Ongoing operator items remain in [`docs/MANUAL_TASKS.md`](./MANUAL_TASKS.md) and [`docs/YOUR_TODO.md`](./YOUR_TODO.md).
 
 ## Nightly report — 2026-07-04
 
