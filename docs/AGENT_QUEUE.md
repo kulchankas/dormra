@@ -61,7 +61,7 @@ Newest report at the top. The agent adds one block per run.
 
 ## Nightly report — 2026-12-28
 
-**Branch(es) / PR(s):** `cursor/nightly-agent-queue-2026-12-28-fc38` → main
+**Branch(es) / PR(s):** [`cursor/nightly-agent-queue-2026-12-28-fc38`](https://github.com/kulchankas/dormra/pull/172) → main
 
 ### Summary
 
